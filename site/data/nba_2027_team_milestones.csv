@@ -513,6 +513,7 @@ Donovan Mitchell,CLE,G,3PM,940,950,10
 Keldon Johnson,SA,F,3PM,690,700,10
 Nikola Vucevic,ORL,C,Steals,540,550,10
 Miles McBride,NY,G,Rebounds,490,500,10
+Kyshawn George,WSH,F,Assists,490,500,10
 Jusuf Nurkic,UTAH,C,Points,490,500,10
 Alperen Sengun,HOU,C,Blocks,340,350,10
 Keegan Murray,SAC,F,Steals,240,250,10
@@ -551,7 +552,6 @@ Kevin Durant,HOU,F,Double Doubles,10,20,10
 Jae'Sean Tate,HOU,F,Double Doubles,10,20,10
 Scoot Henderson,POR,G,Double Doubles,10,20,10
 Kenrich Williams,OKC,G,Rebounds,1489,1500,11
-Kyshawn George,WSH,F,Assists,489,500,11
 Fred VanVleet,HOU,G,3PM,439,450,11
 Jaylin Williams,OKC,F,Games Played,239,250,11
 Brandin Podziemski,GS,G,Steals,239,250,11
@@ -2350,7 +2350,6 @@ Cedric Coward,MEM,F,Rebounds,556,750,194
 Jase Richardson,ORL,G,Points,306,500,194
 Jamison Battle,TOR,F,Rebounds,306,500,194
 Pacome Dadiet,NY,F,Rebounds,56,250,194
-Anthony Davis,WSH,F,Assists,56,250,194
 Zach Edey,MEM,C,Rebounds,805,1000,195
 Jaylen Brown,PHI,G,Assists,55,250,195
 Royce O'Neale,CHA,F,Rebounds,55,250,195
@@ -2358,6 +2357,7 @@ Jock Landale,ATL,C,Assists,55,250,195
 Ron Harper Jr.,BOS,G,Rebounds,55,250,195
 Kingston Flemings,ATL,G,Rebounds,55,250,195
 Nic Claxton,CHI,C,Rebounds,55,250,195
+Anthony Davis,WSH,F,Assists,55,250,195
 Ziaire Williams,LAL,F,Rebounds,55,250,195
 Zuby Ejiofor,ATL,F,Rebounds,54,250,196
 Myron Gardner,MIA,F,Assists,54,250,196
